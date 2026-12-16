@@ -24,6 +24,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[GitHub Info] "
@@ -38,9 +39,12 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and `site/content/github-info.md` before making changes.
 Fetch both https://github.blog/latest/ and https://github.blog/changelog/ with the
-web-fetch tool. Use only recent, relevant information from those official sources
-that helps developers learn GitHub faster. Keep summaries short and practical,
-preserve the existing editorial direction, and link each update to its source.
+web-fetch tool. Also web-fetch https://awesome-copilot.github.com/workflows/ and
+consider relevant Awesome Copilot workflows as a source for practical developer
+guidance. Use only recent, relevant information from the GitHub Blog and relevant
+workflows from Awesome Copilot that help developers learn GitHub faster. Keep
+summaries short and practical, preserve the existing editorial direction, and
+link each update to its source.
 Do not add unsupported claims or duplicate information already on the page.
 
 Edit only `site/content/github-info.md`. Before proposing changes, check open

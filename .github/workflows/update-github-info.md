@@ -11,9 +11,14 @@ permissions:
 strict: true
 engine:
   id: copilot
+  model: deepseek-flash
   copilot-sdk: true
   env:
-    COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+    COPILOT_PROVIDER_BASE_URL: https://api.deepseek.com
+    COPILOT_MODEL: deepseek-flash
+    COPILOT_PROVIDER_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+    COPILOT_PROVIDER_TYPE: openai
+    COPILOT_PROVIDER_WIRE_API: completions
 tools:
   edit: true
   web-fetch:

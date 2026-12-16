@@ -14,6 +14,10 @@ overrides conflicting guidance. Without a matching checkout, load public guides
 at the resolved guidance repository/ref; `main` URLs below are defaults only
 when no ref was supplied. Do not create or edit workflows unless requested.
 
+## Important notes
+
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 ## Execution and safety
 
 - For incident, health, and failure-related optimization requests,

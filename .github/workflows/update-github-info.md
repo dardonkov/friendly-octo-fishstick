@@ -12,7 +12,6 @@ strict: true
 engine:
   id: copilot
   model: deepseek-flash
-  copilot-sdk: true
   env:
     COPILOT_PROVIDER_BASE_URL: https://api.deepseek.com
     COPILOT_MODEL: deepseek-flash
